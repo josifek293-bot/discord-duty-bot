@@ -37,6 +37,8 @@ Všechna nastavení jsou popsaná v souboru `.env.example` a v [anglickém návo
 
 Bot ukládá jen Discord ID a časy začátku a konce služby. Všechno zůstává ve tvém databázovém souboru.
 
+Historii zazálohuješ tak, že bota vypneš a databázový soubor zkopíruješ.
+
 ## Licence
 
 [MIT](LICENSE)

@@ -57,6 +57,8 @@ The panel appears in the duty channel. Run only one copy of the bot per database
 | `LOCK_CHANNEL` | `false` | `true` removes @everyone's right to write in the duty channel. The bot then also needs **Manage Roles**. |
 | `DATABASE_PATH` | `data/duty.sqlite` | Where shifts are stored |
 
+To back up the history, stop the bot and copy the database file.
+
 On a host with a temporary disk, point `DATABASE_PATH` to a persistent volume, otherwise the history is lost with every deploy.
 
 ## Stored data

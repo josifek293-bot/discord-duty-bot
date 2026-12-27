@@ -6,8 +6,8 @@
   "main": "src/index.js",
   "engines": { "node": ">=22.13" },
   "scripts": {
-    "start": "node src/index.js",
-    "test": "node --test"
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
   },
   "keywords": ["discord", "discord-bot", "duty", "time-tracking", "roleplay", "fivem"],
   "license": "MIT",
