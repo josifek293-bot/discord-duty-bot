@@ -1,0 +1,17 @@
+{
+  "name": "discord-duty-bot",
+  "version": "1.0.0",
+  "description": "Self-hosted Discord duty clock for roleplay communities: a button panel, shift history, reminders and leaderboards.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": ["discord", "discord-bot", "duty", "time-tracking", "roleplay", "fivem"],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.27.0"
+  }
+}
